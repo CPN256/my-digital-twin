@@ -12,5 +12,5 @@ export function identityStructuredData(content: AboutContent, image: string) {
     { "@context": "https://schema.org", "@type": "Organization", "@id": `${SITE_URL}/#organization`,
       name: "CAT CPN", url: `${SITE_URL}/`, founder: { "@id": `${SITE_URL}/about#person` } },
     breadcrumb([{ name: "About CAT PHOENIX", path: "/about" }]),
-  ];
+  ] satisfies [Record<string, unknown>, Record<string, unknown>, Record<string, unknown>];
 }

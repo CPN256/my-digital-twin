@@ -38,17 +38,17 @@ export default function About() {
   useSeo({ title: c.seoTitle, description: c.seoDescription, path: "/about", image, jsonLd: identityStructuredData(c, new URL(portrait, SITE_URL).href) });
   usePageTracking("/about");
 
-  return <div className="identity-page min-h-screen">
+  return <div className="min-h-screen">
     <ScrollProgress /><Navbar />
-    <main>
+    <main className="identity-page">
       <header className="relative overflow-hidden pt-24 pb-12 md:pt-36 md:pb-20">
         <div className="absolute inset-y-0 right-0 hidden md:block w-[57%]">
-          <img src={portrait} alt={`${c.name}, known as ${c.publicName}, creator of CAT CPN in Uganda`} fetchPriority="high" className="identity-portrait h-full w-full object-cover object-[center_25%]" />
+          <img src={portrait} alt={`${c.name}, known as ${c.publicName}, creator of CAT CPN in Uganda`} fetchPriority="high" className="identity-portrait h-full w-full object-cover object-top" />
         </div>
         <div className="relative mx-auto max-w-6xl px-6 md:px-10">
           <div className="max-w-xl md:min-h-[420px] flex flex-col justify-center">
             <p className="text-xs font-mono uppercase text-muted-foreground flex items-center gap-2 mb-7"><span className="h-1.5 w-1.5 bg-primary rounded-full" /> The person behind CAT CPN</p>
-            <h1 className="text-5xl md:text-7xl font-bold leading-[1.05]">CAT<br />PHOENIX<span className="text-muted-foreground">.</span></h1>
+            <h1 className="text-5xl md:text-7xl font-bold leading-[1.05]">{c.publicName}<span className="text-muted-foreground">.</span></h1>
             <p className="text-xl md:text-2xl mt-6">{c.name}</p>
             <p className="text-sm text-muted-foreground mt-3 max-w-xs leading-relaxed">{c.role}</p>
             <p className="flex gap-2 items-center text-sm text-muted-foreground mt-4"><MapPin size={14} /> {c.location}</p>
@@ -57,7 +57,7 @@ export default function About() {
               <Button variant="outline" asChild><a href={GITHUB_PROFILE} target="_blank" rel="noopener noreferrer"><Github /> GitHub</a></Button>
             </div>
           </div>
-          <img src={portrait} alt={`${c.name} — owner-supplied portrait`} className="identity-portrait md:hidden w-full h-[340px] mt-10 object-cover object-[center_20%]" />
+          <img src={portrait} alt={`${c.name} — owner-supplied portrait`} className="identity-portrait md:hidden w-full h-[340px] mt-10 object-cover object-top" />
           <p className="relative text-sm mt-10 text-muted-foreground max-w-sm">{c.subtitle}</p>
         </div>
       </header>
