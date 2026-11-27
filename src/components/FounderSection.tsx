@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import portraitAsset from "@/assets/nelson-oundo-portrait.jpg.asset.json";
 import { MapPin, Sparkles } from "lucide-react";
 import { useSiteContent } from "@/hooks/useSiteContent";
 
@@ -50,7 +51,7 @@ const FounderSection = () => {
               />
               <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/40 shadow-[0_0_60px_hsl(168_100%_47%/0.25)]">
                 <img
-                  src="https://lh3.googleusercontent.com/p/AF1QipMIKVFTe6U5MmG016lFmSidB1tRi7-Cfx7UOvGL=s680-w680-h510-rw"
+                  src={portraitAsset.url}
                   alt={`${c.name} - ${c.role}`}
                   className="w-full h-full object-cover object-top"
                 />
