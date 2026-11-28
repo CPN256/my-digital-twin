@@ -12,7 +12,7 @@ import { aboutFallback, resolveAboutContent, isPublicProjectLink } from "@/lib/a
 import { GITHUB_PROFILE, identityStructuredData } from "@/lib/identity-seo";
 import { useSiteContent } from "@/hooks/useSiteContent";
 import { usePageTracking } from "@/hooks/usePageTracking";
-import portraitAsset from "@/assets/nelson-oundo-portrait.jpg.asset.json";
+const portraitAsset = { url: "/nelson-oundo-portrait.jpg" };
 import shareAsset from "@/assets/nelson-oundo-share.jpg.asset.json";
 
 const personalityIcons = [Heart, Shield, Fingerprint, Sparkles, LockKeyhole, MessageCircle];

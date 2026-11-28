@@ -1,3 +1,5 @@
+import Navbar from "@/components/Navbar";
+import FooterSection from "@/components/FooterSection";
 import { useSeo, breadcrumb } from "@/lib/seo";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
@@ -119,7 +121,9 @@ const Forum = () => {
   const visible = filter === "All" ? threads : threads.filter((t) => t.category === filter);
 
   return (
-    <main className="min-h-screen bg-background px-4 py-20">
+    <div className="min-h-screen bg-background">
+    <Navbar />
+    <main className="px-4 pt-28 pb-20">
       <div className="container mx-auto max-w-3xl">
         <Link to="/" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors mb-8">
           <ArrowLeft size={14} /> Back home
@@ -289,6 +293,8 @@ const Forum = () => {
         </div>
       </div>
     </main>
+    <FooterSection />
+    </div>
   );
 };
 

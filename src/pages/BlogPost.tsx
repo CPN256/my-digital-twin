@@ -1,3 +1,5 @@
+import Navbar from "@/components/Navbar";
+import FooterSection from "@/components/FooterSection";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, CalendarDays } from "lucide-react";
@@ -47,7 +49,9 @@ const BlogPost = () => {
   });
 
   return (
-    <main className="min-h-screen bg-background px-4 py-20">
+    <div className="min-h-screen bg-background">
+    <Navbar />
+    <main className="px-4 pt-28 pb-20">
       <div className="container mx-auto max-w-2xl">
         <Link to="/blog" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors mb-8">
           <ArrowLeft size={14} /> All articles
@@ -85,6 +89,8 @@ const BlogPost = () => {
         )}
       </div>
     </main>
+    <FooterSection />
+    </div>
   );
 };
 

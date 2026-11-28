@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import portraitAsset from "@/assets/nelson-oundo-portrait.jpg.asset.json";
+const portraitAsset = { url: "/nelson-oundo-portrait.jpg" };
 import { MapPin, Sparkles } from "lucide-react";
 import { useSiteContent } from "@/hooks/useSiteContent";
 
